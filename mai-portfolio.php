@@ -4,7 +4,8 @@
  * Plugin Name:     Mai Portfolio
  * Plugin URI:      https://bizbudding.com/mai-design-pack/
  * Description:     A versatile and lightweight portfolio plugin for Mai Theme.
- * Version:         1.1.3
+ * Version:         1.1.4
+ * Requires PHP:    8.1
  *
  * Author:          BizBudding
  * Author URI:      https://bizbudding.com
@@ -14,7 +15,7 @@
 if ( ! defined( 'ABSPATH' ) ) exit;
 
 // Must be at the top of the file.
-use YahnisElsts\PluginUpdateChecker\v5\PucFactory;
+use YahnisElsts\PluginUpdateChecker\v6\PucFactory;
 
 /**
  * Main Mai_Portfolio_Plugin Class.
@@ -92,7 +93,7 @@ final class Mai_Portfolio_Plugin {
 	private function setup_constants() {
 		// Plugin version.
 		if ( ! defined( 'MAI_PORTFOLIO_VERSION' ) ) {
-			define( 'MAI_PORTFOLIO_VERSION', '1.1.3' );
+			define( 'MAI_PORTFOLIO_VERSION', '1.1.4' );
 		}
 
 		// Plugin Folder Path.
@@ -165,7 +166,7 @@ final class Mai_Portfolio_Plugin {
 	 */
 	public function updater() {
 		// Bail if plugin updater is not loaded.
-		if ( ! class_exists( 'YahnisElsts\PluginUpdateChecker\v5\PucFactory' ) ) {
+		if ( ! class_exists( 'YahnisElsts\PluginUpdateChecker\v6\PucFactory' ) ) {
 			return;
 		}
 

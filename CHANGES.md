@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.4 (12/6/26)
+* Changed: Requires PHP 8.1 or newer.
+* Changed: Updated the plugin updater to version 6.0.
+
 ## 1.1.3 (12/5/24)
 * Changed: Updated the updater.
 
