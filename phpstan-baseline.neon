@@ -1,0 +1,61 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Method Mai_Portfolio_Plugin\:\:get_post_type_args\(\) with return type void returns mixed but should not return anything\.$#'
+			identifier: return.void
+			count: 1
+			path: mai-portfolio.php
+
+		-
+			message: '#^Method Mai_Portfolio_Plugin\:\:get_tag_args\(\) with return type void returns mixed but should not return anything\.$#'
+			identifier: return.void
+			count: 1
+			path: mai-portfolio.php
+
+		-
+			message: '#^Method Mai_Portfolio_Plugin\:\:get_type_args\(\) with return type void returns mixed but should not return anything\.$#'
+			identifier: return.void
+			count: 1
+			path: mai-portfolio.php
+
+		-
+			message: '#^PHPDoc tag @param references unknown parameter\: \$post_type$#'
+			identifier: parameter.notFound
+			count: 1
+			path: mai-portfolio.php
+
+		-
+			message: '#^Parameter \#2 \$args of function register_post_type expects array\{label\?\: string, labels\?\: array\<string\>, description\?\: string, public\?\: bool, hierarchical\?\: bool, exclude_from_search\?\: bool, publicly_queryable\?\: bool, show_ui\?\: bool, \.\.\.\}, null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: mai-portfolio.php
+
+		-
+			message: '#^Parameter \#3 \$args of function register_taxonomy expects array\{labels\?\: array\<string\>, description\?\: string, public\?\: bool, publicly_queryable\?\: bool, hierarchical\?\: bool, show_ui\?\: bool, show_in_menu\?\: bool, show_in_nav_menus\?\: bool, \.\.\.\}, null given\.$#'
+			identifier: argument.type
+			count: 2
+			path: mai-portfolio.php
+
+		-
+			message: '#^Result of method Mai_Portfolio_Plugin\:\:get_post_type_args\(\) \(void\) is used\.$#'
+			identifier: method.void
+			count: 1
+			path: mai-portfolio.php
+
+		-
+			message: '#^Result of method Mai_Portfolio_Plugin\:\:get_tag_args\(\) \(void\) is used\.$#'
+			identifier: method.void
+			count: 1
+			path: mai-portfolio.php
+
+		-
+			message: '#^Result of method Mai_Portfolio_Plugin\:\:get_type_args\(\) \(void\) is used\.$#'
+			identifier: method.void
+			count: 1
+			path: mai-portfolio.php
+
+		-
+			message: '#^Static property Mai_Portfolio_Plugin\:\:\$instance \(Mai_Portfolio_Plugin\) in isset\(\) is not nullable\.$#'
+			identifier: isset.property
+			count: 1
+			path: mai-portfolio.php
