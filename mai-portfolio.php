@@ -6,6 +6,7 @@
  * Description:     A versatile and lightweight portfolio plugin for Mai Theme.
  * Version:         1.1.4
  * Requires PHP:    8.1
+ * Tested up to:    7.2
  *
  * Author:          BizBudding
  * Author URI:      https://bizbudding.com
